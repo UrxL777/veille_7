@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Masterclass - Dataset</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #0066cc;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+      margin: 10px auto;
+      max-width: 900px;
+      background: #fff;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #004080;
+    }
+    footer {
+      background: #004080;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Masterclass : Collecte, Nettoyage et Analyse de Données</h1>
+  </header>
+
+  <nav>
+    <a href="#collecte">Collecte</a>
+    <a href="#nettoyage">Nettoyage</a>
+    <a href="#analyse">Analyse</a>
+    <a href="#dataset">Dataset</a>
+  </nav>
+
+  <section id="collecte">
+    <h2>📊 Collecte de données</h2>
+    <h3>Définition</h3>
+    <p>La collecte consiste est le processus de rassembler et mesurere des informations brutes sur des sujets pécis depuis différentes sources sur des sujets bien précis.
+        Immaginons que vous soyez un détective, Pour résoudre une enquête, vous devez rassembler des indices (des empreintes, des témoignages, des objets).
+        La collecte de données, c'est exactement cela : c'est la phase où l'on rassemble tous les "indices" (les données brutes) qui serviront plus tard à comprendre une situation ou à prendre une décision.
+    </p>
+    <h3>Comment se fait la collecte de données ?</h3>
+    <p>ELle se fait en général soit par méthodes directes ou manuelles
+        (sondages, questionnaires, entretiens individuels, observations sur le terrain), soit par méthodes automatique (appels d'API, web scraping, extraction de base de données...).</p>
+  </section>
+
+  <section id="nettoyage">
+    <h2>🧹 Nettoyage de données</h2>
+    <h3>Définition</h3>
+    <p>Le nettoyage des données, c'est l'action de traquer et de corriger toutes les erreurs dans un fichier pour qu'il devienne fiable. C'est une étape indispensable, car des données sales (avec des fautes, des trous ou des doublons) sont comme un GPS qui vous donnerait une mauvaise adresse.
+     Elles rendent toutes les analyses qui suivent fausses et peuvent mener à de mauvaises décisions.</p>
+    <p><strong>Exemple :</strong> Imaginons une dame voulant cuisiner du riz.
+Quand elle ouvre le sac, il y a parfois des petits cailloux ou des grains abîmés.
+Avant de cuire, tu enlèves les cailloux et tu gardes seulement les bons grains.
+Eh bien, nettoyer des données, c'est exactement pareil: on enlève les erreurs et on garde les informations utiles. </p>
+  </section>
+
+  <section id="analyse">
+    <h2>📈 Analyse de données</h2>
+    <h3>Définition</h3>
+    <p>L'analyse de données, c'est l'action d'examiner, 
+    de transformer et de comprendre des données pour en tirer des informations utiles et prendre de meilleures décisions.
+    </p>
+    <h3>Pourquoi c'est important ?</h3>
+    <p>Sans analyse, les données ne sont qu'un tas de chiffres et de mots qui ne veulent rien dire. L'analyse permet de :
+        <ul>
+            <li>Comprendre le passé : Que s'est-il passé ? (ex: les ventes ont baissé)</li>
+            <li>Expliquer le présent : Pourquoi cela arrive ? (ex: parce qu'il a plu tout le mois)</li>
+            <li>Prévoir le futur : Qu'est-ce qui va se passer ? (ex: il faut acheter des parapluies)</li>
+        </ul>
+    </p>
+  </section>
+
+  <section id="dataset">
+    <h2>📂 Dataset</h2>
+    <h3>Définition</h3>
+    <p>Un dataset est un ensemble structuré de données, organisé en lignes (observations) et colonnes (variables), 
+        permettant de stocker des informations de manière strucutrée, faciliter le nettoyage, permettre l'analyse et servir de base a des modèles.</p>
+        <p><strong>Exemple :</strong>
+    <table border="1" cellpadding="5">
+      <tr><th>ID</th><th>Quartier</th><th>Âge</th><th>Sexe</th><th>Type de crime</th><th>Date</th></tr>
+      <tr><td>1</td><td>Cocody</td><td>32</td><td>H</td><td>Agression</td><td>2025-01-12</td></tr>
+      <tr><td>2</td><td>Yopougon</td><td>27</td><td>F</td><td>Homicide</td><td>2025-02-03</td></tr>
+    </table>
+    Chaque ligne correspond à une observation (ici, une victime ou un cas de crime).
+    Chaque colonne correspond à une variable (quartier, âge, sexe, type de crime, date).
+    Ce dataset permet de stocker toutes les informations de manière organisée, facilitant ainsi le nettoyage (par exemple vérifier que l'âge est bien un nombre et que la date est valide),
+    l'analyse des données (par exemple calculer l'âge moyen des victimes ou voir quel quartier est le plus touché).
+
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Veille technologique by <strong>Uriel AKPA</strong> | Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
